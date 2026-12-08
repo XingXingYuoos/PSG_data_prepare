@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-labelledby="t-psgdp-dark d-psgdp-dark">
+  <title id="t-psgdp-dark">PSG Data Prepare</title>
+  <desc id="d-psgdp-dark">Multi-source PSG dataset scripts — SHHS1, Sleep-EDF, ISRUC, HMC &amp; PhysioNet 2018 Pipelines</desc>
+  <defs>
+    <clipPath id="clip-psgdp-dark">
+      <rect x="0" y="0" width="1280" height="380" rx="24" ry="24"/>
+    </clipPath>
+    
+    <linearGradient id="bg-psgdp-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="56%" stop-color="#050608"/>
+      <stop offset="100%" stop-color="#0A0B0F"/>
+    </linearGradient>
+    <radialGradient id="spot-psgdp-dark" cx="640" cy="0" r="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.075"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="catch-psgdp-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tcatch-psgdp-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="sp-psgdp-dark" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5F5F7" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#F5F5F7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F5F5F7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sa-psgdp-dark" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2997FF" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#2997FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#2997FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sf-psgdp-dark" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#86868B" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#86868B" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#86868B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#clip-psgdp-dark)">
+    <rect width="1280" height="380" fill="url(#bg-psgdp-dark)"/>
+    <rect width="1280" height="380" fill="url(#spot-psgdp-dark)"/>
+
+    <!-- Subtle 3+7 Optical Resonance Filaments -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M 60 385 C 350 274, 660 138, 1040 -22" stroke="url(#sp-psgdp-dark)" stroke-width="2.1"/>
+      <path d="M 124 396 C 420 286, 735 152, 1125 -14" stroke="url(#sp-psgdp-dark)" stroke-width="1.5"/>
+      <path d="M 192 402 C 495 296, 820 168, 1220 -2" stroke="url(#sa-psgdp-dark)" stroke-width="1.3"/>
+      <path d="M 670 398 C 890 274, 1070 158, 1300 22" stroke="url(#sf-psgdp-dark)" stroke-width="0.9"/>
+      <path d="M 730 402 C 940 286, 1115 178, 1320 62" stroke="url(#sf-psgdp-dark)" stroke-width="0.85"/>
+      <path d="M 792 404 C 992 298, 1160 202, 1338 106" stroke="url(#sf-psgdp-dark)" stroke-width="0.8"/>
+      <path d="M 856 404 C 1044 312, 1200 228, 1348 152" stroke="url(#sf-psgdp-dark)" stroke-width="0.75"/>
+      <path d="M 920 404 C 1094 326, 1236 256, 1354 202" stroke="url(#sf-psgdp-dark)" stroke-width="0.7"/>
+    </g>
+
+    <line x1="354" y1="56" x2="354" y2="324" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+    <!-- Left Tailored Emblem -->
+    <g>
+      <rect x="48" y="58" width="266" height="264" rx="20" fill="#0F1014" stroke="#FFFFFF" stroke-opacity="0.085" stroke-width="1"/>
+      <text x="68" y="88" fill="#86868B" font-family="'Fragment Mono', ui-monospace, monospace" font-size="10" letter-spacing="1.4">COHORT PIPELINES</text>
+      <!-- Multi-Channel EEG/EOG/EMG Signal Traces -->
+      <rect x="66" y="102" width="230" height="46" rx="10" fill="#16181F"/>
+      <text x="78" y="118" fill="#86868B" font-family="'Fragment Mono', ui-monospace, monospace" font-size="8.5">EEG · C4-M1</text>
+      <path d="M 78 135 L 92 132 L 100 124 L 108 140 L 116 126 L 126 134 L 136 120 L 146 142 L 156 125 L 166 136 L 178 122 L 188 139 L 198 128 L 210 135 L 222 121 L 234 140 L 246 127 L 260 134 L 274 128 L 284 134" fill="none" stroke="#2997FF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+
+      <rect x="66" y="156" width="230" height="46" rx="10" fill="#16181F"/>
+      <text x="78" y="172" fill="#86868B" font-family="'Fragment Mono', ui-monospace, monospace" font-size="8.5">EOG · E1-M2</text>
+      <path d="M 78 189 Q 96 177, 114 189 T 150 189 T 186 189 T 222 189 T 258 189 T 284 186" fill="none" stroke="#3ECAE8" stroke-width="1.6" stroke-linecap="round"/>
+
+      <!-- Hypnogram Stage Step Strip -->
+      <rect x="66" y="210" width="230" height="92" rx="10" fill="#16181F"/>
+      <text x="78" y="228" fill="#86868B" font-family="'Fragment Mono', ui-monospace, monospace" font-size="8.5">HYPNOGRAM · 30s EPOCHS</text>
+      <path d="M 78 246 H 104 V 258 H 134 V 274 H 176 V 288 H 214 V 262 H 248 V 250 H 284" fill="none" stroke="#F5F5F7" stroke-opacity="0.78" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="104" cy="246" r="2.8" fill="#2997FF"/>
+      <circle cx="176" cy="274" r="2.8" fill="#3ECAE8"/>
+      <circle cx="248" cy="250" r="2.8" fill="#2997FF"/>
+    </g>
+
+    <!-- Right Editorial Typography & Concentric Bento Tray -->
+    <g>
+      <circle cx="401" cy="80" r="3.5" fill="#2997FF"/>
+      <text x="415" y="84" fill="#98989D" font-family="'Fragment Mono', 'SFMono-Regular', ui-monospace, monospace" font-size="11.5" font-weight="500" letter-spacing="2.2">UNIFIED PSG SCRIPTS · REPRODUCIBLE SLEEP DATASETS</text>
+      <g transform="translate(1190, 80)">
+        <circle cx="0" cy="0" r="3.5" fill="#2997FF"/>
+        <circle cx="16" cy="0" r="3.5" fill="#34D399"/>
+        <circle cx="32" cy="0" r="3.5" fill="#AE8EFF"/>
+      </g>
+
+      <text x="396" y="152" fill="#F5F5F7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Noto Sans SC', sans-serif" font-size="46" font-weight="600" letter-spacing="-0.8">PSG Data Prepare</text>
+
+      <text x="398" y="196" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Noto Sans SC', sans-serif" font-size="15.5">
+        <tspan fill="#E5E5EA" font-weight="500">Multi-source PSG dataset scripts</tspan>
+        <tspan fill="#86868B" dx="6">·</tspan>
+        <tspan fill="#98989D" dx="6">SHHS1, Sleep-EDF, ISRUC, HMC &amp; PhysioNet 2018 Pipelines</tspan>
+      </text>
+
+      <!-- Concentric Inner Bento Metric Tray -->
+      <rect x="396" y="234" width="832" height="92" rx="16" ry="16" fill="#0F1014" stroke="#FFFFFF" stroke-opacity="0.075" stroke-width="1"/>
+      <line x1="414" y1="234.5" x2="1210" y2="234.5" stroke="url(#tcatch-psgdp-dark)" stroke-width="1"/>
+      <text x="418.0" y="257" fill="#86868B" font-family="'Fragment Mono', 'SFMono-Regular', ui-monospace, monospace" font-size="10" letter-spacing="1.2">01 · DATASETS</text>
+      <text x="418.0" y="290" fill="#2997FF" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Noto Sans SC', sans-serif" font-size="26" font-weight="600" letter-spacing="-0.5">5 Cohorts</text>
+      <text x="418.0" y="311" fill="#98989D" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif" font-size="11.5">SHHS1 · EDF · ISRUC · HMC</text>
+      <line x1="604.0" y1="252" x2="604.0" y2="308" stroke="#FFFFFF" stroke-opacity="0.075" stroke-width="1"/>
+      <text x="626.0" y="257" fill="#86868B" font-family="'Fragment Mono', 'SFMono-Regular', ui-monospace, monospace" font-size="10" letter-spacing="1.2">02 · FORMAT</text>
+      <text x="626.0" y="290" fill="#F5F5F7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Noto Sans SC', sans-serif" font-size="24" font-weight="600" letter-spacing="-0.5">Unified NPY</text>
+      <text x="626.0" y="311" fill="#98989D" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif" font-size="11.5">Sequence &amp; Label Splits</text>
+      <line x1="812.0" y1="252" x2="812.0" y2="308" stroke="#FFFFFF" stroke-opacity="0.075" stroke-width="1"/>
+      <text x="834.0" y="257" fill="#86868B" font-family="'Fragment Mono', 'SFMono-Regular', ui-monospace, monospace" font-size="10" letter-spacing="1.2">03 · LICENSE</text>
+      <text x="834.0" y="290" fill="#F5F5F7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Noto Sans SC', sans-serif" font-size="26" font-weight="600" letter-spacing="-0.5">Apache-2.0</text>
+      <text x="834.0" y="311" fill="#98989D" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif" font-size="11.5">Open Research Scripts</text>
+      <line x1="1020.0" y1="252" x2="1020.0" y2="308" stroke="#FFFFFF" stroke-opacity="0.075" stroke-width="1"/>
+      <text x="1042.0" y="257" fill="#86868B" font-family="'Fragment Mono', 'SFMono-Regular', ui-monospace, monospace" font-size="10" letter-spacing="1.2">04 · NEXT GEN</text>
+      <text x="1042.0" y="290" fill="#F5F5F7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Noto Sans SC', sans-serif" font-size="26" font-weight="600" letter-spacing="-0.5">PSGPrep</text>
+      <text x="1042.0" y="311" fill="#98989D" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif" font-size="11.5">22-Profile PyPI Successor</text>
+    </g>
+
+    <line x1="28" y1="1" x2="1252" y2="1" stroke="url(#catch-psgdp-dark)" stroke-width="1"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="379" rx="24" ry="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+</svg>

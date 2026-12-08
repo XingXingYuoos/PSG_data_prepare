@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="20" viewBox="0 0 1200 20" role="img" aria-label="Optical divider">
+  <defs>
+    <linearGradient id="d-l-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D1D1F" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#1D1D1F" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#1D1D1F" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="d-r-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D1D1F" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#1D1D1F" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#1D1D1F" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="d-a-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0071E3" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0071E3" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#0071E3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="10" x2="578" y2="10" stroke="url(#d-l-light)" stroke-width="1"/>
+  <line x1="622" y1="10" x2="1180" y2="10" stroke="url(#d-r-light)" stroke-width="1"/>
+  <path d="M 420 7.2 Q 600 10 780 7.2" fill="none" stroke="url(#d-a-light)" stroke-width="0.75"/>
+  <path d="M 420 12.8 Q 600 10 780 12.8" fill="none" stroke="url(#d-a-light)" stroke-width="0.75"/>
+  <circle cx="588" cy="10" r="1.2" fill="#86868B" fill-opacity="0.75"/>
+  <circle cx="612" cy="10" r="1.2" fill="#86868B" fill-opacity="0.75"/>
+  <circle cx="600" cy="10" r="2.8" fill="#0071E3"/>
+</svg>
